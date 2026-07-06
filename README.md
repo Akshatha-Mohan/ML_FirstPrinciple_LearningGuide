@@ -12,7 +12,7 @@ Built for an Imaging Science PhD preparing for ML research / applied-scientist i
 ## View the guide
 
 - **The guide file:** [deep-generative-models-guide.html](deep-generative-models-guide.html) — download or clone, then open in any browser.
-- **View it rendered in your browser (no download):** [open via htmlpreview](https://htmlpreview.github.io/?https://github.com/Akshatha-Mohan/ML_FirstPrinciple_LearningGuide/blob/main/deep-generative-models-guide.html) — equations render live via MathJax.
+- **View it rendered in your browser (no download):** [open the live page](https://akshatha-mohan.github.io/ML_FirstPrinciple_LearningGuide/deep-generative-models-guide.html) — hosted on GitHub Pages, equations render live via MathJax.
 
 ## Contents
 

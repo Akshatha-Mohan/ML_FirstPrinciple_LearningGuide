@@ -9,6 +9,11 @@ A single-file, visual, first-principles study guide to the math behind the four 
 
 Built for an Imaging Science PhD preparing for ML research / applied-scientist interviews. Every concept is rebuilt from the ground up: what problem it solves, why the math looks the way it does, and how to explain it on a whiteboard.
 
+## View the guide
+
+- **The guide file:** [deep-generative-models-guide.html](deep-generative-models-guide.html) — download or clone, then open in any browser.
+- **View it rendered in your browser (no download):** [open via htmlpreview](https://htmlpreview.github.io/?https://github.com/Akshatha-Mohan/ML_FirstPrinciple_LearningGuide/blob/main/deep-generative-models-guide.html) — equations render live via MathJax.
+
 ## Contents
 
 - Recurring math foundations (latent variables, KL divergence, expectations, the gradient-through-a-sample problem)
